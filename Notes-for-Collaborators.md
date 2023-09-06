@@ -10,7 +10,7 @@ Everything in the linked blog post above applies. The adjustment that I am makin
 
 We can use GitHub to help keep track of open issues/tasks or to-do's that need to be completed. Thankfully Github has some really useful built-in functions that allow this to occur.
 
-1. When there is something that needs to be changed with a particular file, whether that is for new drafts, new files we are adding, and/or adjustments to the code or documentation of the repository, we can create an "[Issue](https://github.com/DamonCharlesRoberts/elite_norms_mass_polarization/issues)" by going to the tab at the top of the repository's page. 
+1. When there is something that needs to be changed with a particular file, whether that is for new drafts, new files we are adding, and/or adjustments to the code or documentation of the repository, we can create an "[Issue](https://github.com/DamonCharlesRoberts/judiciary_nominations/issues)" by going to the tab at the top of the repository's page. 
 
 You will also want to look to a right sidebar on the page that lets you "Assign" a particular collaborator to solve an issue. Please mark that so we all know who needs to complete the task. If it is just a general "this task needs to be completed by one of us, but I'm not sure who," then you can indicate that in the details of the issue and then just mark everyone in as an Assignee. Then we can figure out who has the bandwidth or is the best person to complete that task by commenting on the issue.
 
