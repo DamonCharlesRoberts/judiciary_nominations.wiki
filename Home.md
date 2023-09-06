@@ -18,4 +18,6 @@ If you are not familiar with Quarto, I'd recommend checking out their [extensive
 
 ## How can you contribute?
 
-This repository is for replication purposes. If you notice an issue in the project, feel free to create an Issue in the repository by going to the "Issues" tab. For those who notify us of issues, we are happy to acknowledge your feedback on our project!
+This repository is for replication purposes. If you are not a listed collaborator on the project and if you notice an issue in the project, feel free to create an Issue in the repository by going to the "Issues" tab. For those who notify us of issues, we are happy to acknowledge your feedback on our project!
+
+For those that are listed as collaborators on the project and want to know how to collaborate, please read the [Collaboration](https://github.com/DamonCharlesRoberts/judiciary_nominations/wiki/Notes-for-collaborators) page on this [WIKI](https://github.com/DamonCharlesRoberts/judiciary_nominations/wiki/).
