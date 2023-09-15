@@ -8,7 +8,7 @@ The blog post should provide most details and information about making sure that
 
 Everything in the linked blog post above applies. The adjustment that I am making here is one that I mean to update in the blog post. 
 
-We can use GitHub to help keep track of open issues/tasks or to-do's that need to be completed. Thankfully Github has some really useful built-in functions that allow this to occur.
+We can use GitHub to help keep track of open issues/tasks or to-do's that need to be completed. Thankfully Github has some really useful built-in functions that allow this to occur. One such way to keep track of tasks, what is being done is by building a Github project. I have already built [one for us](https://github.com/DamonCharlesRoberts/judiciary_nominations/projects), so things shouldn't need to change too much. But for the Github project to update, you should be sure to use this workflow:
 
 1. When there is something that needs to be changed with a particular file, whether that is for new drafts, new files we are adding, and/or adjustments to the code or documentation of the repository, we can create an "[Issue](https://github.com/DamonCharlesRoberts/judiciary_nominations/issues)" by going to the tab at the top of the repository's page. 
 
