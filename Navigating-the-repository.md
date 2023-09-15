@@ -1,12 +1,12 @@
 ## Some details about how the repository is organized
 
 - `main` branch: for big milestones; big drafts.
-- `drafts` branch: for smaller but still important drafts.
+- `initials-#` branch: for drafts not yet to be integrated and to keep track of tasks being worked on.
 
 ## What am I looking at in this repository?
 
 - `data/`:
-    - `transcripts.zip`: A zip folder containing all of the raw PDF files of the transcripts analyzed in the project.
+    - `transcripts/`: A set of zip folder containing all of the raw PDF files of the transcripts analyzed in the project.
     - `judge_demographic_data.csv`: A CSV file containing demographic data of the nominees put before a Senate judiciary confirmation hearing.
 - `drafts/`: 
     - `genderedHearings.pdf`: A pdf of the current draft of the manuscript.
