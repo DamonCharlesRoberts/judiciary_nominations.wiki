@@ -32,4 +32,11 @@ On that sidebar, you can also create a branch that is specifically tied to that 
 
 9. Once the pull request has been closed, the local and remote "development" or "draft" branch has been deleted, then we will go back to our "Issues" tab, find the issue that we just resolved, then we will indicate that the task has been completed, and then paste the link to the completed pull request so that we've got good documentation telling us when each task was complete if we need it later. Then once we have done that, we can click on "Close issue with comment". An example can be found [here](https://github.com/DamonCharlesRoberts/elite_norms_mass_polarization/issues/1).
 
+
+### Transcript files with Git Large File Storage
+
+Okay, there wasn't much of a way around this without putting these files in some other place besides Github which should potentially create some issues. So, I have a `.zip` file for each of the major folders that should contain the individual transcript data. Even with these folders being compressed, they were still pretty large -- about 2 GB in total.
+
+Github can't handle files that large without slightly more help. In comes Git LFS (Git large file storage). I've set things up so that you won't have to interact with the repository any differently than you would otherwise. To keep track of the files as they change though, you will need to install Git LFS. To install it, you can follow these nifty instructions that they have on their [main page.](https://git-lfs.com) Once you do that, you should be all set up and ready to go. No need to do anything differently.
+
 Hopefully, this is all useful and ensures that we have consistent, good, and efficient documentation for the repository to help us work quicker on the project as well as ensure our project is reproducible! If you have questions about this documentation, then create an "Issue" and let me know what your questions are so I can update this documentation!
