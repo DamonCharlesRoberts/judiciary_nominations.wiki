@@ -6,11 +6,21 @@ This wiki is a supplement to the `README.md` file. The `README.md` file provides
 
 This repository is for replication purposes for an academic project examining differences in rates of the number of interruptions and topics discussed during Senate judiciary confirmation hearings. Those who wish to replicate all parts of the project have access to all of the data, code, and files generated for this project.
 
-## What tools am I using in this repository?
+## What tools are we using in this repository?
 
-The drafts of the manuscript are generated using Quarto (`.qmd` files) which are like highly customizable and multi-language `.rmd` files. The code to perform the analyses relies on the R statistical computing language and on Python. For the R code used in this project, the repository comes with the `renv` information to install all of the project's dependencies with the same versions used by the authors. For the Python code used in this project, the repository comes with `poetry` information to install all of the project's dependencies with the same versions used by the author.
+### Reports
+
+The drafts of the manuscript are generated using Quarto (1.3.450), `.qmd`, files which are like highly customizable and multi-language `.rmd` files. The code to perform the analyses relies on the R statistical computing language and on Python. For the R code used in this project, the repository comes with the `renv` information to install all of the project's dependencies with the same versions used by the authors. For the Python code used in this project, the repository comes with `poetry` information to install all of the project's dependencies with the same versions used by the author.
 
 For more information on using Quarto, please see the [Quarto team's official documentation](https://quarto.org/) which provides a comprehensive guide to the basics of using the tool along with more advanced customization. For documentation on using `renv` environments, please see the [Posit team's official documentation](https://rstudio.github.io/renv/articles/renv.html). For documentation on using `poetry` environments, please see the [Poetry team's official documentation](https://python-poetry.org/)
+
+### Cleaning
+
+To clean the data we are using a mixture of Python (3.11), the Pola-rs (0.19.7) Python API, and the DuckDB (0.9.1) PostgreSQL API. Except for converting the PDF documents into a simple data.frame data structure, we are relying on PostgreSQL DuckDB databases. Our SQL IDE is DBeaver (23.2.2.202310081633).
+
+### Analysis
+
+To analyze the data we are primarily using Python (3.11) libraries in Quarto (1.3.450) which essentially executes the code in a Jupyter Notebook and then converts it into a LaTeX document to produce the PDF. For specific library details, please see the Poetry.lock file produced with Poetry (1.5.1).
 
 ## How can you use these materials?
 
